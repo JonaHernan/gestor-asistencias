@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asistencias | Control de Asistencia</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <h2>Asistencias</h2>
+      <p>Panel administrativo</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="empleados.html">Empleados</a>
+      <a href="asistencias.html" class="active">Asistencias</a>
+      <a href="reportes.html">Reportes</a>
+      <button id="btnCerrarSesion" class="btn-logout">Cerrar sesión</button>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <h1>Asistencias</h1>
+      <p>Consulta y filtrado de registros de asistencia.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Filtros</h2>
+
+      <form id="formFiltros" class="form-grid form-grid-filtros">
+        <input type="date" id="fechaFiltro">
+
+        <select id="empleadoFiltro">
+          <option value="">Todos los empleados</option>
+        </select>
+
+        <button type="submit" class="btn-primary">Filtrar</button>
+        <button type="button" id="btnLimpiarFiltros" class="btn-secundario">Limpiar</button>
+      </form>
+
+      <div id="mensajeAsistencias"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Lista de asistencias</h2>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Empleado</th>
+            <th>Correo</th>
+            <th>Fecha</th>
+            <th>Entrada</th>
+            <th>Salida</th>
+            <th>Reporte</th>
+          </tr>
+        </thead>
+        <tbody id="tablaAsistenciasBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+</div>
+<script type="module" src="js/asistencias.js"></script>
+</body>
+</html>

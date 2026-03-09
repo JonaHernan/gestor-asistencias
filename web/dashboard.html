@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Control de Asistencia</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h2>Asistencias</h2>
+        <p>Panel administrativo</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="empleados.html">Empleados</a>
+        <a href="asistencias.html">Asistencias</a>
+        <a href="reportes.html">Reportes</a>
+        <button id="btnCerrarSesion" class="btn-logout">Cerrar sesión</button>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Bienvenido, <span id="nombreUsuario">Usuario</span></p>
+        </div>
+      </header>
+      <div id="mensajeDashboard"></div>
+
+      <section class="cards-grid">
+        <article class="card">
+          <h3>Empleados registrados</h3>
+          <p id="totalEmpleados">0</p>
+        </article>
+
+        <article class="card">
+          <h3>Asistencias hoy</h3>
+          <p id="asistenciasHoy">0</p>
+        </article>
+
+        <article class="card">
+          <h3>Turnos activos</h3>
+          <p id="turnosActivos">0</p>
+        </article>
+
+        <article class="card">
+          <h3>Reportes hoy</h3>
+          <p id="reportesHoy">0</p>
+        </article>
+      </section>
+    </main>
+
+  </div>
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

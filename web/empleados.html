@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empleados | Control de Asistencia</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<div class="sidebar-brand">
+<h2>Asistencias</h2>
+<p>Panel administrativo</p>
+</div>
+
+<nav class="sidebar-nav">
+<a href="dashboard.html">Dashboard</a>
+<a href="empleados.html" class="active">Empleados</a>
+<a href="asistencias.html">Asistencias</a>
+<a href="reportes.html">Reportes</a>
+
+<button id="btnCerrarSesion" class="btn-logout">Cerrar sesión</button>
+</nav>
+
+</aside>
+
+<main class="main-content">
+
+<header class="topbar">
+<h1>Gestión de empleados</h1>
+<p>Administración de usuarios del sistema.</p>
+</header>
+
+<section class="panel">
+
+<h2>Registrar empleado</h2>
+
+<form id="formEmpleado" class="form-grid">
+<input type="text" id="nombreEmpleado" placeholder="Nombre completo" required>
+<input type="email" id="correoEmpleado" placeholder="Correo electrónico" required>
+<input type="password" id="passwordEmpleado" placeholder="Contraseña" required>
+<button type="submit" class="btn-primary">Crear empleado</button>
+</form>
+
+<div id="mensajeEmpleado"></div>
+
+</section>
+
+<section class="panel">
+  <h2>Lista de empleados</h2>
+
+  <table class="tabla">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Rol</th>
+        <th>Fecha</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tbody id="tablaEmpleadosBody"></tbody>
+  </table>
+</section>
+
+</main>
+</div>
+<script type="module" src="js/empleados.js"></script>
+</body>
+</html>

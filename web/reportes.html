@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportes | Control de Asistencia</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <h2>Asistencias</h2>
+      <p>Panel administrativo</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="empleados.html">Empleados</a>
+      <a href="asistencias.html">Asistencias</a>
+      <a href="reportes.html" class="active">Reportes</a>
+      <button id="btnCerrarSesion" class="btn-logout">Cerrar sesión</button>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <h1>Reportes</h1>
+      <p>Consulta de reportes de asistencia por empleado y fecha.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Filtros del reporte</h2>
+
+      <form id="formReportes" class="form-grid form-grid-filtros">
+  <input type="date" id="fechaReporte">
+
+  <select id="empleadoReporte">
+    <option value="">Todos los empleados</option>
+  </select>
+
+  <button type="submit" class="btn-primary">Generar reporte</button>
+  <button type="button" id="btnLimpiarReporte" class="btn-secundario">Limpiar</button>
+  <button type="button" id="btnImprimirReporte" class="btn-secundario">Imprimir / Guardar PDF</button>
+</form>
+
+      <div id="mensajeReporte"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Resultado del reporte</h2>
+
+    <div class="encabezado-reporte-print">
+  <h1>Reporte de Asistencias</h1>
+  <p>Sistema de Control de Asistencia</p>
+  <p id="fechaGeneracionReporte">Fecha de generación: --</p>
+</div>
+
+      <div class="resumen-reporte">
+        <div class="mini-card">
+          <span>Total registros</span>
+          <strong id="totalRegistrosReporte">0</strong>
+        </div>
+      </div>
+
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Empleado</th>
+            <th>Correo</th>
+            <th>Fecha</th>
+            <th>Entrada</th>
+            <th>Salida</th>
+            <th>Reporte</th>
+          </tr>
+        </thead>
+        <tbody id="tablaReportesBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+</div>
+<script type="module" src="js/reportes.js"></script>
+</body>
+</html>
